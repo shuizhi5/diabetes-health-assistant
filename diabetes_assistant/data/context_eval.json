@@ -1,0 +1,200 @@
+{
+  "keep_recent": 6,
+  "turns": [
+    {
+      "turn": 1,
+      "n_messages": 1,
+      "baseline_tokens": 235,
+      "new_tokens": 235,
+      "api_prompt_tokens": 1537,
+      "has_summary": false
+    },
+    {
+      "turn": 2,
+      "n_messages": 2,
+      "baseline_tokens": 253,
+      "new_tokens": 253,
+      "api_prompt_tokens": 2286,
+      "has_summary": false
+    },
+    {
+      "turn": 3,
+      "n_messages": 3,
+      "baseline_tokens": 284,
+      "new_tokens": 284,
+      "api_prompt_tokens": 2168,
+      "has_summary": false
+    },
+    {
+      "turn": 4,
+      "n_messages": 4,
+      "baseline_tokens": 310,
+      "new_tokens": 310,
+      "api_prompt_tokens": 1798,
+      "has_summary": false
+    },
+    {
+      "turn": 5,
+      "n_messages": 5,
+      "baseline_tokens": 333,
+      "new_tokens": 333,
+      "api_prompt_tokens": 1798,
+      "has_summary": false
+    },
+    {
+      "turn": 6,
+      "n_messages": 6,
+      "baseline_tokens": 358,
+      "new_tokens": 358,
+      "api_prompt_tokens": 1979,
+      "has_summary": false
+    },
+    {
+      "turn": 7,
+      "n_messages": 7,
+      "baseline_tokens": 379,
+      "new_tokens": 428,
+      "api_prompt_tokens": 1707,
+      "has_summary": true
+    },
+    {
+      "turn": 8,
+      "n_messages": 8,
+      "baseline_tokens": 402,
+      "new_tokens": 442,
+      "api_prompt_tokens": 2411,
+      "has_summary": true
+    },
+    {
+      "turn": 9,
+      "n_messages": 9,
+      "baseline_tokens": 416,
+      "new_tokens": 425,
+      "api_prompt_tokens": 2091,
+      "has_summary": true
+    },
+    {
+      "turn": 10,
+      "n_messages": 10,
+      "baseline_tokens": 431,
+      "new_tokens": 414,
+      "api_prompt_tokens": 2360,
+      "has_summary": true
+    },
+    {
+      "turn": 11,
+      "n_messages": 11,
+      "baseline_tokens": 446,
+      "new_tokens": 437,
+      "api_prompt_tokens": 2635,
+      "has_summary": true
+    },
+    {
+      "turn": 12,
+      "n_messages": 12,
+      "baseline_tokens": 468,
+      "new_tokens": 434,
+      "api_prompt_tokens": 2623,
+      "has_summary": true
+    },
+    {
+      "turn": 13,
+      "n_messages": 13,
+      "baseline_tokens": 490,
+      "new_tokens": 463,
+      "api_prompt_tokens": 4385,
+      "has_summary": true
+    },
+    {
+      "turn": 14,
+      "n_messages": 14,
+      "baseline_tokens": 509,
+      "new_tokens": 459,
+      "api_prompt_tokens": 2026,
+      "has_summary": true
+    },
+    {
+      "turn": 15,
+      "n_messages": 15,
+      "baseline_tokens": 533,
+      "new_tokens": 481,
+      "api_prompt_tokens": 4294,
+      "has_summary": true
+    },
+    {
+      "turn": 16,
+      "n_messages": 16,
+      "baseline_tokens": 548,
+      "new_tokens": 503,
+      "api_prompt_tokens": 2180,
+      "has_summary": true
+    },
+    {
+      "turn": 17,
+      "n_messages": 17,
+      "baseline_tokens": 564,
+      "new_tokens": 504,
+      "api_prompt_tokens": 3297,
+      "has_summary": true
+    },
+    {
+      "turn": 18,
+      "n_messages": 18,
+      "baseline_tokens": 584,
+      "new_tokens": 502,
+      "api_prompt_tokens": 2179,
+      "has_summary": true
+    },
+    {
+      "turn": 19,
+      "n_messages": 19,
+      "baseline_tokens": 608,
+      "new_tokens": 504,
+      "api_prompt_tokens": 2487,
+      "has_summary": true
+    },
+    {
+      "turn": 20,
+      "n_messages": 20,
+      "baseline_tokens": 625,
+      "new_tokens": 502,
+      "api_prompt_tokens": 2020,
+      "has_summary": true
+    },
+    {
+      "turn": 21,
+      "n_messages": 21,
+      "baseline_tokens": 643,
+      "new_tokens": 496,
+      "api_prompt_tokens": 2231,
+      "has_summary": true
+    },
+    {
+      "turn": 22,
+      "n_messages": 22,
+      "baseline_tokens": 670,
+      "new_tokens": 508,
+      "api_prompt_tokens": 2941,
+      "has_summary": true
+    },
+    {
+      "turn": 23,
+      "n_messages": 23,
+      "baseline_tokens": 685,
+      "new_tokens": 498,
+      "api_prompt_tokens": 2994,
+      "has_summary": true
+    },
+    {
+      "turn": 24,
+      "n_messages": 24,
+      "baseline_tokens": 699,
+      "new_tokens": 492,
+      "api_prompt_tokens": 1973,
+      "has_summary": true
+    }
+  ],
+  "after_truncation_avg_baseline": 538.9,
+  "after_truncation_avg_new": 471.8,
+  "token_reduction_pct": 12.5
+}
