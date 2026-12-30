@@ -25,3 +25,6 @@ frontend/node_modules/
 .vscode/
 .DS_Store
 Thumbs.db
+
+# 文档 / PDF
+*.pdf
